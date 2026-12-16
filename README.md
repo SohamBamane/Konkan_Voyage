@@ -65,14 +65,9 @@ src
 
 ---
 
-## 🔐 Admin Login
+## 🔐 Admin Access
 
-> Admin login is secured using Spring Security.
-
-- **Username**: `admin`
-- **Password**: `admin123`
-
-You can change this in `SecurityConfig.java` under the `InMemoryUserDetailsManager` bean.
+Admin routes are protected with Spring Security. Configure the admin username and password through environment variables or local configuration before running the application. Do not commit real credentials to the repository.
 
 ---
 
@@ -81,8 +76,8 @@ You can change this in `SecurityConfig.java` under the `InMemoryUserDetailsManag
 1. **Clone the Repository**
 
 ```bash
-git clone https://github.com/yourusername/konkan-voyage.git
-cd konkan-voyage
+git clone https://github.com/SohamBamane/Konkan_Voyage.git
+cd Konkan_Voyage
 ```
 
 2. **Start MySQL** (or use H2)
@@ -90,9 +85,9 @@ cd konkan-voyage
 - Update your database config in `application.properties`
 
 ```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/konkanvoyage
-spring.datasource.username=root
-spring.datasource.password=yourpassword
+spring.datasource.url=${DB_URL:jdbc:mysql://localhost:3306/konkanvoyage}
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
 spring.jpa.hibernate.ddl-auto=update
 ```
 
@@ -107,20 +102,6 @@ spring.jpa.hibernate.ddl-auto=update
 
 - Home Page: [http://localhost:8080](http://localhost:8080)
 - Admin Login: [http://localhost:8080/login](http://localhost:8080/login)
-
----
-
-## 📸 Screenshots
-
-<details>
-<summary>🖼 Click to Expand</summary>
-
-- Homepage with Packages
-- Booking Form
-- Admin Dashboard
-- Printable Ticket View
-
-</details>
 
 ---
 
@@ -144,8 +125,8 @@ This project is for educational and demonstration purposes only.
 
 ## 🙋‍♂️ Developed By
 
-**Soham Bamane**
-🧑‍💻 Java Full-Stack Developer
-📧 codeminer29@gmail.com
-🌐 LinkedIn: https://www.linkedin.com/in/soham-bamane-1637602a0/
-🌐 GitHub: https://github.com/codeminer29
+**Soham Bamane** — Entry-Level Full-Stack / Software Developer
+- GitHub: https://github.com/SohamBamane
+- LinkedIn: https://www.linkedin.com/in/soham-bamane-11feb29jan/
+- Portfolio: https://sohambamane.github.io/Portfolio/
+- Email: soham.bamane.1129@gmail.com
